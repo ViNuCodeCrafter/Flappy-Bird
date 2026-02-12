@@ -1,0 +1,43 @@
+=========================
+
+UNITY GENERATED FOLDERS
+
+=========================
+
+[Ll]ibrary/ [Tt]emp/ [Oo]bj/ [Bb]uild/ [Bb]uilds/ [Ll]ogs/ UserSettings/
+[Mm]emoryCaptures/
+
+=========================
+
+UNITY AUTO RECOVERY
+
+=========================
+
+Assets/_Recovery/
+
+=========================
+
+VISUAL STUDIO / VS CODE
+
+=========================
+
+.vs/ .vscode/ .csproj .unityproj .sln .suo .tmp .user .userprefs .pidb
+.booproj .svd .pdb .mdb .opendb .VC.db
+
+=========================
+
+OS GENERATED FILES
+
+=========================
+
+.DS_Store Thumbs.db
+
+=========================
+
+GIT ATTRIBUTES (OPTIONAL RECOMMENDED)
+
+=========================
+
+Uncomment if needed
+
+*.cs text eol=lf
